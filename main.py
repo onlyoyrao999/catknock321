@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I didn't knock it over — I promoted it to the floor, where it "
-    "finally gets the attention you only give things once they're broken."
+    "It was teetering on the edge begging to fall, so I helped it "
+    "finish the thought. I accept payment in treats."
 )
 
 
